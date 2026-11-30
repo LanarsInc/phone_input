@@ -1,5 +1,5 @@
 import 'package:phone_input/src/flags/flags.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:phone_input/src/number_parser/models/iso_code.dart';
 
 import 'country_selector/country.dart';

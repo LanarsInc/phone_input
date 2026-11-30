@@ -1,6 +1,6 @@
 import 'package:phone_input/l10n/generated/phone_field_localization.dart';
 import 'package:phone_input/src/flags/flags.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'country.dart';
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SearchInput extends StatelessWidget {
   /// Callback triggered when the content of the search input changes.

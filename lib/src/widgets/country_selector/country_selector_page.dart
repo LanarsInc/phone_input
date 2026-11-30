@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:phone_input/l10n/generated/phone_field_localization.dart';
 import 'package:phone_input/l10n/generated/phone_field_localization_en.dart';
 import 'package:phone_input/src/number_parser/models/iso_code.dart';

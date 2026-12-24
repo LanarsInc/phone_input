@@ -1,5 +1,5 @@
 import 'package:phone_input/src/flags/flags.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:phone_input/src/number_parser/models/iso_code.dart';
 
 import 'country_selector/country.dart';
@@ -8,6 +8,10 @@ import 'country_selector/country.dart';
 class CountryCodeChip extends StatelessWidget {
   /// The country associated with the component.
   final Country country;
+
+  /// Determines if the country code text (ie: +34) is displayed, pass
+  /// false to keep just the flag.
+  final bool showCountryCode;
 
   /// Determines if the country flag should be displayed.
   final bool showFlag;
@@ -35,6 +39,7 @@ class CountryCodeChip extends StatelessWidget {
     super.key,
     required IsoCode isoCode,
     this.countryCodeTextStyle = const TextStyle(),
+    this.showCountryCode = true,
     this.showFlag = true,
     this.flagSize = 20,
     this.flagShape = BoxShape.circle,
@@ -56,11 +61,12 @@ class CountryCodeChip extends StatelessWidget {
           ),
           const SizedBox(width: 8),
         ],
-        Text(
-          country.displayCountryCode,
-          style: countryCodeTextStyle,
-          textDirection: textDirection,
-        ),
+        if (showCountryCode)
+          Text(
+            country.displayCountryCode,
+            style: countryCodeTextStyle,
+            textDirection: textDirection,
+          ),
         if (showArrow) ...[
           AnimatedRotation(
             turns: isListVisible ? 0 : 0.5,
